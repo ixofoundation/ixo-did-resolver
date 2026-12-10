@@ -11,6 +11,8 @@ It reads the on-chain IID document via the chain's RPC endpoint and returns a DI
 
 ## API
 
+The full OpenAPI description, with public hosts and response schemas, is in [`docs/openapi.yaml`](docs/openapi.yaml).
+
 ### `GET /1.0/identifiers/:did`
 
 Resolves a DID and returns a [DID resolution result](https://www.w3.org/TR/did-core/#did-resolution-metadata) (`didDocument`, `didResolutionMetadata`, `didDocumentMetadata`).
